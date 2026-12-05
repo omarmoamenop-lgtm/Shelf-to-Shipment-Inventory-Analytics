@@ -38,7 +38,7 @@ This project audits catalog stock health, multi-channel revenue performance, and
   5. **Urgent Action List:** Flagged non-dispatched orders on zero-stock titles prioritized by SAR value.
 
 ![SQL 1 Inventory Health Status & Stock Valuation](./SQL%201%20Inventory%20Health%20Status%20%26%20Stock%20Valuation.PNG)
-![SQL 2 Order Fulfillment Risk](./SQL%202%20Order%20Fulfillment%20Risk%20via%20LEFT%20JOIN%20with%20Inventory%20master.PNG)
+![SQL 2 Order Fulfillment Risk](./SQL%202%20%20Order%20Fulfillment%20Risk%20via%20LEFT%20JOIN%20with%20Inventory%20master.PNG)
 ![SQL 3 Marketplace Performance](./SQL%203%20Marketplace%20Performance%20%26%20Order%20Status%20Breakdown.PNG)
 ![SQL 4 Top Ordered Titles](./SQL%204%20Top%20Ordered%20Titles%20%26%20Stock%20Coverage%20Snapshot.PNG)
 ![SQL 5 Urgent Action List](./SQL%205%20Urgent%20Action%20List%20-%20Out%20of%20Stock%20Orders%20Not%20Dispatched.PNG)
